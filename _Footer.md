@@ -1,1 +1,1 @@
-[Discord](https://quotientbot.xyz/support) | [Invite](https://quotientbot.xyz/invite)
+[Discord Server](https://quotientbot.xyz/support) | [Invite Quotient](https://quotientbot.xyz/invite)
