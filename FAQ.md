@@ -1,1 +1,1 @@
-# Frequently Asked Questions
+1. [How do I change Quotient's prefix for my server?](https://github.com/quotientbot/Quotient-Bot/wiki/how-do-I-change-prefix%3F)
